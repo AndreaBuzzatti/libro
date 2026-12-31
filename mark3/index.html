@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jarvis MARK III: scaricalo gratis</title>
+<meta name="description" content="Jarvis MARK III, gratis e in italiano, per Mac, Windows e Linux. E il libro in arrivo per costruirne uno tutto tuo, senza saper programmare.">
+<meta property="og:title" content="Jarvis MARK III: scaricalo gratis"><meta property="og:description" content="Gratis e in italiano. E il libro per costruirne uno tutto tuo.">
+<meta property="og:image" content="https://andreabuzzatti.github.io/libro/mark3/img/anteprima.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#03101d">
+<style>
+@font-face{font-family:Orbitron;src:url(img/Orbitron.ttf);font-weight:400 900;font-display:swap}
+:root{--fondo:#03101d;--testo:#eaf6ff;--tenue:#a3c0da;--blu:#4db8ff;--oro:#ffd36b;--rosso:#e0352b}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--testo);font:17px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,sans-serif}
+main{max-width:720px;margin:0 auto;padding:26px 18px 60px}h1,h2{font-family:Orbitron,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,11.5vw,66px);font-weight:900;color:var(--oro)}h1 small{display:block;font-size:.42em;color:var(--blu);letter-spacing:.14em;margin-bottom:6px}h2{font-size:clamp(23px,6vw,31px);font-weight:800}
+p{margin:0 0 14px}.sotto{font-size:19px;margin:12px 0 18px}.schermo{width:100%;height:auto;display:block;border-radius:10px;margin:20px 0}
+.tasto{display:block;width:100%;text-align:center;padding:17px 18px;border-radius:12px;border:0;font-family:inherit;font-size:19px;font-weight:800;line-height:1.25;text-decoration:none;cursor:pointer;margin:0 0 12px}
+.scarica{background:var(--rosso);color:#fff}.manda{background:#0d2b45;color:var(--testo)}.avvisa{background:#ffd503;color:#04133a}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pic{font-size:15px;color:var(--tenue)}ol{padding-left:22px;margin:0 0 14px}li{margin-bottom:7px}code{background:#0d2b45;padding:1px 6px;border-radius:5px;font-size:15px}a{color:var(--blu)}
+.libro{margin-top:44px;background:#061544;border-radius:16px;padding:24px 20px;display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center}.libro img{width:100%;height:auto;border-radius:6px;display:block}.libro .tasto{margin:0}
+.come{margin-top:40px}.come h2{margin-bottom:12px}footer{margin-top:44px;color:var(--tenue);font-size:15px}
+@media(max-width:520px){.libro{grid-template-columns:112px 1fr;gap:16px;padding:20px 16px}.libro .largo{grid-column:1/-1}}@media(min-width:521px){.libro .largo{grid-column:2}.libro img{grid-row:1/3}}
+[hidden]{display:none}
+</style></head><body><main>
+<h1><small>JARVIS</small>MARK III</h1>
+<p class="sotto">Gratis e in italiano. Voce, grafica a tutto schermo, casa in 3D, consumi e promemoria.</p>
+<p id="tel" class="pic" hidden><b>Sei dal telefono?</b> MARK III si installa su un computer: mandati il link e scaricalo da lì. Poi lo usi anche dallo smartphone.</p>
+<button class="tasto scarica" id="invia" hidden>Mandami il link sul computer</button>
+<a class="tasto scarica" id="zip" href="https://github.com/AndreaBuzzatti/jarvis/archive/refs/tags/mark-iii.zip">Scarica MARK III</a>
+<p class="pic">Per Mac, Windows e Linux. <a href="https://github.com/AndreaBuzzatti/jarvis">Guida completa e codice su GitHub</a></p>
+<img class="schermo" src="img/mark3.jpg" width="1400" height="788" alt="La grafica di MARK III: il globo, la casa in 3D e le finestre">
+
+<section class="libro"><img src="img/libro.jpg" width="640" height="1024" alt="Copertina del libro Gervasio, Dai i superpoteri a casa tua">
+<div><h2>Oppure costruiscine uno tutto tuo</h2><p style="margin:10px 0 0">Il libro parte da zero e va un pezzo alla volta. Non serve saper programmare: io non lo so fare.</p></div>
+<div class="largo"><a class="tasto avvisa" href="https://fb2cf5f7.sibforms.com/serve/MUIFAMjQ9vaXlxhGM7j0VcFkFdik4468wWPJNi9obHl4qgcfj-MlLGF5tQxiGM3hdeVDJbpY8YlVR3l7lvbOCJaJdpFsb3B50iF2l_hy31xf0p_5PuIcF1BqIesWdSDoUZYtmx8mNZgHzWh6GlCfJiunbyM9DT17zTzqJ4rki2UggOSf9fUwgkbcChF6SaYkkhP1rloxVV0-_BlXmg==">Avvisami quando esce</a><p class="pic" style="margin:10px 0 0">Lasci l'email, poi la confermi dal messaggio che ricevi. Se non lo vedi, guarda nello spam.</p></div></section>
+
+<section class="come"><h2>Come si installa</h2>
+<ol><li>Scarica il file e aprilo con un doppio clic, così si estrae la cartella.</li><li>Dentro, doppio clic su <code>AVVIA_JARVIS.bat</code> (Windows) o <code>Avvia Jarvis.command</code> (Mac).</li><li>Ti chiede una chiave gratuita di Groq e ti spiega dove prenderla.</li></ol>
+<p class="pic">La prima volta il Mac può bloccarlo: nella guida su GitHub c'è come sbloccarlo. Per luci, temperature e consumi serve Home Assistant.</p></section>
+<footer>Andrea Buzzatti · <a href="https://www.youtube.com/@andreabuzzatti">YouTube</a> · <a href="https://www.instagram.com/andreabuzzatti">Instagram</a> · <a href="https://www.tiktok.com/@andreabuzzatti">TikTok</a></footer>
+</main><script>
+// dal telefono il pulsante principale diventa «mandati il link»: lo scarico serve sul computer
+if (/iPhone|iPad|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform))) {
+  const q = s => document.getElementById(s), u = "https://andreabuzzatti.github.io/libro/mark3/";
+  q("tel").hidden = q("invia").hidden = false; q("zip").className = "tasto manda"; q("zip").textContent = "Scarica comunque qui";
+  q("invia").onclick = async () => { try { if (navigator.share) return await navigator.share({title: "Jarvis MARK III", url: u}); } catch (e) { if (e.name === "AbortError") return; }
+    location.href = "mailto:?subject=" + encodeURIComponent("Jarvis MARK III da scaricare sul computer") + "&body=" + encodeURIComponent(u); };
+}
+</script></body></html>
